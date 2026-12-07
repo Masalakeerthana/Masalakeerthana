@@ -5,7 +5,7 @@ I am an **AI & Machine Learning Developer and Python Enthusiast** from Hyderabad
 ---
 
 ### 🚀 Featured Project
-* **[AI-Powered UPI Fraud Detection System](https://github.com)** — An end-to-end fraud detection web application that identifies fraudulent UPI transactions, credit card payments, and malicious QR codes in real time using Machine Learning (Random Forest, Logistic Regression) + hybrid rule-based logic.
+* **[AI-Powered UPI Fraud Detection System](https://github.com/Masalakeerthana/upi-fraud-detection)** — An end-to-end fraud detection web application that identifies fraudulent UPI transactions, credit card payments, and malicious QR codes in real time using Machine Learning (Random Forest, Logistic Regression) + hybrid rule-based logic.
 
 ---
 
@@ -18,5 +18,5 @@ I am an **AI & Machine Learning Developer and Python Enthusiast** from Hyderabad
 ---
 
 ### 📫 Connect With Me
-* **GitHub:** [@Masalakeerthana](https://github.com)
+* **GitHub:** [@Masalakeerthana](https://github.com/Masalakeerthana)
 * **Location:** Hyderabad, India
