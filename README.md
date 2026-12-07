@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi there, I'm Keerthana Masala 👋
 
-<!--
-**Masalakeerthana/Masalakeerthana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **AI & Machine Learning Developer and Python Enthusiast** from Hyderabad, India, focused on building intelligent, real-world web applications for fintech and cybersecurity.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Project
+* **[AI-Powered UPI Fraud Detection System](https://github.com)** — An end-to-end fraud detection web application that identifies fraudulent UPI transactions, credit card payments, and malicious QR codes in real time using Machine Learning (Random Forest, Logistic Regression) + hybrid rule-based logic.
+
+---
+
+### 🛠️ Tech Stack & Skills
+* **Languages:** Python, JavaScript, HTML5, CSS3
+* **Machine Learning & Computer Vision:** Scikit-learn, Pandas, NumPy, OpenCV, Pyzbar, Joblib
+* **Backend & Web Development:** Flask, REST APIs, Flask-CORS
+* **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📫 Connect With Me
+* **GitHub:** [@Masalakeerthana](https://github.com)
+* **Location:** Hyderabad, India
