@@ -1,22 +1,27 @@
 ### Hi there, I'm Keerthana Masala 👋
 
-I am an **AI & Machine Learning Developer and Python Enthusiast** from Hyderabad, India, focused on building intelligent, real-world web applications for fintech and cybersecurity.
+I am a **Computer Science & Engineering graduate** from Hyderabad, India, focused on **Artificial Intelligence, Machine Learning, Data Analytics, and Autonomous Systems**. I build end-to-end AI applications combining supervised learning, computer vision, and explainable decision logic.
 
 ---
 
-### 🚀 Featured Project
-* **[AI-Powered UPI Fraud Detection System](https://github.com/Masalakeerthana/upi-fraud-detection)** — An end-to-end fraud detection web application that identifies fraudulent UPI transactions, credit card payments, and malicious QR codes in real time using Machine Learning (Random Forest, Logistic Regression) + hybrid rule-based logic.
+### 📄 Research & Publications
+* **IRJET (March 2026):** *"UPI Fraud Detection System Using Artificial Intelligence and Machine Learning"* — Official implementation available in [`upi-fraud-detection`](https://github.com).
 
 ---
 
-### 🛠️ Tech Stack & Skills
-* **Languages:** Python, JavaScript, HTML5, CSS3
-* **Machine Learning & Computer Vision:** Scikit-learn, Pandas, NumPy, OpenCV, Pyzbar, Joblib
-* **Backend & Web Development:** Flask, REST APIs, Flask-CORS
-* **Tools:** Git, GitHub, VS Code
+### 🚀 Featured Projects
+* **[AI-Powered UPI Fraud Detection System](https://github.com):** Real-time detection for UPI transactions, credit card payments, and malicious QR codes using Random Forest, Logistic Regression, OpenCV/Pyzbar, and hybrid rule-based explainability.
+* **[Smart Parking Management System](https://github.com)** *(Live Demo: [masalakeerthana.github.io/smart-parking-system](https://github.io))*: Responsive multi-zone parking availability and slot reservation platform covering five commercial hubs in Hyderabad.
+
+---
+
+### 🛠️ Tech Stack & Tools
+* **Languages:** Python, JavaScript (ES6), C/C++, SQL, HTML5, CSS3
+* **AI, ML & Computer Vision:** PyTorch, Scikit-learn, OpenCV, YOLOv8, Pandas, NumPy, Pyzbar, Joblib
+* **Backend & Deployment:** Flask, REST APIs, Git, GitHub, GitHub Pages, VS Code
 
 ---
 
 ### 📫 Connect With Me
-* **GitHub:** [@Masalakeerthana](https://github.com/Masalakeerthana)
+* **GitHub:** [@Masalakeerthana](https://github.com)
 * **Location:** Hyderabad, India
