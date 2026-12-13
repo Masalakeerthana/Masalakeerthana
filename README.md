@@ -11,7 +11,7 @@ I am a **Computer Science & Engineering graduate** from Hyderabad, India, focuse
 
 ### Featured Projects
 * **[AI-Powered UPI Fraud Detection System](https://github.com/Masalakeerthana/upi-fraud-detection):** Real-time detection for UPI transactions, credit card payments, and malicious QR codes using Random Forest, Logistic Regression, OpenCV/Pyzbar, and hybrid rule-based explainability.
-* **[Smart Parking Management System](https://github.com/Masalakeerthana/smart-parking-system)** *(Live Demo: [masalakeerthana.github.io/smart-parking-system](https://github.iosmart-parking-system/))*: Responsive multi-zone parking availability and slot reservation platform covering five commercial hubs in Hyderabad.
+* **[Smart Parking Management System](https://github.com/Masalakeerthana/smart-parking-system)** *(Live Demo: [masalakeerthana.github.io/smart-parking-system](https://masalakeerthana.github.io/smart-parking-system/))*: Responsive multi-zone parking availability and slot reservation platform covering five commercial hubs in Hyderabad.
 
 ---
 
